@@ -22,6 +22,11 @@ data/raw/
     a.jpg
 ```
 
+## Data note (CASIA-WebFace subset)
+Experiments in the accompanying manuscript were conducted on a **selected subset** of the **cropped CASIA-WebFace** dataset (Kaggle mirror: `debarghamitraroy/casia-webface`).  
+**Not all identities/images from the full dataset were used**, so reported results may not represent performance on the entire CASIA-WebFace corpus.
+
+
 ## Run the evolution loop
 ```bash
 python main_evolve.py

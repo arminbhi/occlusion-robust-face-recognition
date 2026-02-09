@@ -1,0 +1,34 @@
+project:
+  input_size: 128
+  embedding_size: 512
+  rounds: 2
+  device: "cuda"
+  seed: 42
+
+data:
+  raw_dir: "data/raw"
+  synthetic_dir: "data/synthetic"
+  hard_dir: "data/hard_samples"
+  assets_dir: "assets"
+  num_workers: 2
+
+training:
+  base_epochs: 1
+  round_epochs: 1
+  batch_size: 4
+  lr: 0.02
+  weight_decay: 0.0005
+  momentum: 0.9
+  amp: true
+
+mining:
+  occlusions: ["mask", "glasses", "hair", "scarf", "blackout"]
+  severe_sim_lt: 0.40
+  medium_sim_lt: 0.70
+  n_severe: 16
+  n_medium: 10
+  n_low: 6
+  unknown_threshold: 0.45
+
+checkpoints:
+  dir: "checkpoints"

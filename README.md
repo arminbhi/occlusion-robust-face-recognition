@@ -23,7 +23,8 @@ data/raw/
 ```
 
 ## Data note (CASIA-WebFace subset)
-Experiments in the accompanying manuscript were conducted on a **selected subset** of the **cropped CASIA-WebFace** dataset (Kaggle mirror: `debarghamitraroy/casia-webface`).  
+Experiments in the accompanying manuscript were conducted on a **selected subset** of the **cropped CASIA-WebFace** dataset 
+(Kaggle mirror:  https://www.kaggle.com/datasets/debarghamitraroy/casia-webface ).  
 **Not all identities/images from the full dataset were used**, so reported results may not represent performance on the entire CASIA-WebFace corpus.
 
 
